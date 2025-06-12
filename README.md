@@ -2,7 +2,6 @@
 Full stack developer from Chile 👯
 
 - 🌱 Self-taught and constantly growing
-- 💻 Currently studying the Certified Tech Developer degree
 - ☕ Open to talk, share knowledge and learn new things.
 - ⚡ Enthusiastic about art, science and technology. I also like board games.🎆
 
