@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">KM · Karin Melissa Escobar</title>
+<desc id="d">Logo [KM] con la barra de tres acentos, una consola que escribe: Frontend Software Engineer, design systems, Sevilla; y una composición geométrica animada.</desc>
+<style>
+.mono{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.cover{transform-box:fill-box;transform-origin:right center}
+@keyframes type{to{transform:scaleX(0)}}
+.caret{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.sun{animation:float 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.hill{animation:breathe 9s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.tile{animation:tilt 11s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes breathe{50%{transform:scale(1.06)}}
+@keyframes tilt{50%{transform:rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){.cover{display:none}.caret,.sun,.hill,.tile{animation:none}}
+</style>
+<rect width="1200" height="320" fill="#F3EFE7"/>
+<g transform="translate(40 66) scale(0.95)"><path d="M27.68 139.44V41.68H59.4V56.24H43.28V124.88H59.4V139.44Z M79.16 128.0V52.08H94.76V81.512H102.144L114.624 52.08H131.576L115.976 88.376L132.2 128.0H115.04L102.144 95.864H94.76V128.0Z M139.168 128.0V52.08H156.744L163.712 76.0Q164.856 79.744 165.428 82.552Q166.0 85.36 166.104 86.504Q166.208 85.36 166.78 82.552Q167.352 79.744 168.392 76.0L175.256 52.08H192.832V128.0H178.584V107.2Q178.584 101.48 178.844 95.188Q179.104 88.896 179.52 82.656Q179.936 76.416 180.456 70.956Q180.976 65.496 181.392 61.44L172.656 95.76H159.448L150.296 61.44Q150.816 65.288 151.336 70.644Q151.856 76.0 152.324 82.188Q152.792 88.376 153.104 94.824Q153.416 101.272 153.416 107.2V128.0Z M210.2 139.44V124.88H226.32V56.24H210.2V41.68H241.92V139.44Z" fill="#17181C"/><rect x="10" y="150" width="83.2" height="12" fill="#B5652B"/><rect x="93.2" y="150" width="83.2" height="12" fill="#D9A441"/><rect x="176.4" y="150" width="83.2" height="12" fill="#5E6B3A"/></g>
+<g>
+<rect x="330" y="52" width="560" height="226" fill="#FBF9F4" stroke="#17181C" stroke-width="1.5"/>
+<line x1="330" y1="88" x2="890" y2="88" stroke="#17181C" stroke-width="1.5"/>
+<rect x="346" y="65" width="10" height="10" fill="#B5652B"/><circle cx="373" cy="70" r="5" fill="#D9A441"/><rect x="385" y="65" width="10" height="10" fill="#5E6B3A"/>
+<text x="874" y="75" text-anchor="end" class="mono" style="font-size:12px" fill="#8A4A1E">~/km</text>
+<text x="354" y="122" class="mono"><tspan fill="#9A4F1C">$</tspan> <tspan fill="#17181C">whoami</tspan></text>
+<rect class="cover" x="350" y="104" width="76.0" height="26" fill="#FBF9F4" style="animation:type 0.28s steps(8) 0.5s forwards"/>
+<text x="354" y="150" class="mono"><tspan fill="#5E6B3A">✓</tspan> <tspan fill="#17181C">name: </tspan><tspan fill="#9A4F1C">Karin Melissa Escobar</tspan></text>
+<rect class="cover" x="350" y="132" width="265.0" height="26" fill="#FBF9F4" style="animation:type 1.02s steps(29) 1.03s forwards"/>
+<text x="354" y="178" class="mono"><tspan fill="#5E6B3A">✓</tspan> <tspan fill="#17181C">role: </tspan><tspan fill="#9A4F1C">Frontend Software Engineer</tspan></text>
+<rect class="cover" x="350" y="160" width="310.0" height="26" fill="#FBF9F4" style="animation:type 1.19s steps(34) 2.3s forwards"/>
+<text x="354" y="206" class="mono"><tspan fill="#5E6B3A">✓</tspan> <tspan fill="#17181C">focus: </tspan><tspan fill="#9A4F1C">design systems · frontend architecture</tspan></text>
+<rect class="cover" x="350" y="188" width="427.0" height="26" fill="#FBF9F4" style="animation:type 1.65s steps(47) 3.74s forwards"/>
+<text x="354" y="234" class="mono"><tspan fill="#5E6B3A">✓</tspan> <tspan fill="#17181C">base: </tspan><tspan fill="#9A4F1C">Sevilla, ES · remote-first</tspan></text>
+<rect class="cover" x="350" y="216" width="310.0" height="26" fill="#FBF9F4" style="animation:type 1.19s steps(34) 5.64s forwards"/>
+<text x="354" y="262" class="mono" fill="#9A4F1C">$ <tspan class="caret">▍</tspan></text>
+<rect class="cover" x="350" y="244" width="40" height="26" fill="#FBF9F4" style="animation:type 0.01s steps(1) 7.08s forwards"/>
+</g>
+<g transform="translate(930 40)">
+<rect class="tile" x="0" y="0" width="120" height="120" fill="#B5652B"/>
+<circle class="sun" cx="180" cy="60" r="60" fill="#D9A441"/>
+<path class="hill" d="M0 240A120 120 0 0 1 120 120V240Z" fill="#5E6B3A"/>
+<rect x="120" y="120" width="120" height="120" fill="#17181C"/>
+</g>
+</svg>
